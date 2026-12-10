@@ -5,7 +5,7 @@ from aiogram.filters import CommandStart
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 
-BOT_TOKEN = "https://script.google.com/macros/s/AKfycbwOsCcchX7WUUf8ZyepeTrw5KJP7OeJnpv-EYrCgfgrW0ziSPL5wQqQX9ZL61Xp2Qap/exec"
+BOT_TOKEN = "9149322837:AAHwHAFBMb0k9gMS4g-zYexlXa6VZADBLlg"
 GOOGLE_SCRIPT_URL = "https://docs.google.com/spreadsheets/d/1kWo2OEpFiaHDApVclQqWtNcNBYhthDmKaul14Qfup5k/edit?hl=ru&gid=1370296368#gid=1370296368"
 
 bot = Bot(token=BOT_TOKEN)
